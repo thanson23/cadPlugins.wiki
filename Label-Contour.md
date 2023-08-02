@@ -1,6 +1,6 @@
 ## Description
 ***
-command line: LabelContour \n
+command line: LabelContour \
 Labels contours with elevation, automatically rotates and scales text. Text is placed so polyline passes through it.
 ## Parameters
 ***
