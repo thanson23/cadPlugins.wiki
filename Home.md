@@ -1,6 +1,6 @@
 Welcome to the cadPlugins wiki!
 
 plugins
-* labelContour
+* [label contour](https://github.com/thanson23/cadPlugins/wiki/Label-Contour)
 * labelZValues
 * VMRcontrol
