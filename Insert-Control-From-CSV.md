@@ -1,5 +1,5 @@
 ## Description
-command line: vmrControl \
+command line: csvControl \
 takes control point csv file and inserts block symbol and xyz text
 ## Parameters
 ### CSV File
